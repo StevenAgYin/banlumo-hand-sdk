@@ -23,7 +23,7 @@ setup(
     install_requires=['setuptools'],
     zip_safe=True,
     maintainer='Banlumo',
-    maintainer_email='yinaiguo@gmail.com',
+    maintainer_email='hello@banlumo.com',
     description='RH16 Python controller - Banlumo integration edition',
     license='MIT',
     tests_require=['pytest'],

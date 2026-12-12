@@ -4,7 +4,7 @@
   <name>rh16_msg_py</name>
   <version>1.0.0</version>
   <description>RH16 Hand Messages for Python - 16自由度手部消息定义</description>
-  <maintainer email="yinaiguo@gmail.com">Banlumo</maintainer>
+  <maintainer email="hello@banlumo.com">Banlumo</maintainer>
   <license>MIT</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>

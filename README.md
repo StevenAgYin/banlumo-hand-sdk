@@ -1,12 +1,16 @@
-# Banlumo Hand SDK
+# Banlumo GZ1621V2 integration resources
 
-Python / ROS 2 integration source and evaluation documentation for dexterous-hand projects supported through Banlumo.
+The [Banlumo GZ1621V2](https://www.banlumo.com/#product-gz1621v2) is a five-finger dexterous hand with 16 active degrees of freedom and 21 joints. This repository provides Python and ROS 2 integration resources.
+
+[English brochure](https://www.banlumo.com/assets/gz1621v2-brochure-en.pdf) · [中文彩页](https://www.banlumo.com/assets/gz1621v2-brochure-zh.pdf)
+
+For OEM or ODM projects, contact Banlumo to discuss the minimum initial order quantity and custom development requirements.
 
 **Status: development preview. No hardware validation or production release.**
 
 ## Start with your configuration
 
-Contact **Banlumo — yinaiguo@gmail.com** with your hand model, hardware revision, firmware, host OS, ROS distribution and intended task. Website: https://www.banlumo.com/
+Contact **Banlumo — hello@banlumo.com** with your hand model, hardware revision, firmware, host OS, ROS distribution and intended task. Website: https://www.banlumo.com/
 
 GZ1621V2 is the current commercial product designation. This source retains RH16 package names. Match the exact hardware revision and firmware to the source before use; the commercial model name does not establish compatibility.
 

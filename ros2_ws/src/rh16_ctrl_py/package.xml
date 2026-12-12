@@ -4,7 +4,7 @@
   <name>rh16_ctrl_py</name>
   <version>1.0.0</version>
   <description>RH16 Python controller - Banlumo integration edition</description>
-  <maintainer email="yinaiguo@gmail.com">Banlumo</maintainer>
+  <maintainer email="hello@banlumo.com">Banlumo</maintainer>
   <license>MIT</license>
 
   <buildtool_depend>ament_python</buildtool_depend>
