@@ -8,3 +8,7 @@
 - Excluded bytecode caches, shell rebuild helpers and precompiled libraries.
 - Preserved upstream license and file-level provenance.
 - Added offline syntax / XML validation; no ROS build, simulation or hardware test is claimed.
+
+## 2026-12-12
+
+- Updated current commercial product labels to GZ1621V2 / GZ0611V1 as applicable. Source package names, license notices, provenance and hardware behavior remain unchanged.

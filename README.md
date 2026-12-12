@@ -8,7 +8,7 @@ Python / ROS 2 integration source and evaluation documentation for dexterous-han
 
 Contact **Banlumo — yinaiguo@gmail.com** with your hand model, hardware revision, firmware, host OS, ROS distribution and intended task. Website: https://www.banlumo.com/
 
-RY-H1 is the product designation currently under evaluation. This source uses RH16 package names. The exact RY-H1 ↔ RH16 hardware/firmware mapping is not confirmed; do not assume compatibility from the product name.
+GZ1621V2 is the current commercial product designation. This source retains RH16 package names. Match the exact hardware revision and firmware to the source before use; the commercial model name does not establish compatibility.
 
 ## What is included
 
